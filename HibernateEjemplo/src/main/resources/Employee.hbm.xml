@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC
+        "-//Hibernate Mapping DTD 3.0//EN"
+        "http://www.hibernate.org/dtd/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+  <class name="com.aday.hibernateejemplo.modelo.Empleado" table="employee">
+    <id name="id" type="long" column="id">
+      <generator class="increment" />
+    </id>
+    <property name="nombre" type="string" column="firstName" />
+    <property name="salario" type="double" column="salary" />
+    <many-to-one name="departamento" class="com.aday.hibernateejemplo.modelo.Departamento" />
+  </class>
+</hibernate-mapping>
+        

@@ -1,0 +1,4 @@
+com\aday\hibernateejemplo\modelo\Empleado.class
+com\aday\hibernateejemplo\HibernateUtil.class
+com\aday\hibernateejemplo\modelo\Departamento.class
+com\aday\hibernateejemplo\HibernateEjemplo.class
